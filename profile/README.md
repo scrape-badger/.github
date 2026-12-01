@@ -13,6 +13,14 @@ Web scraping APIs that return clean JSON: social media, Google, AI answer engine
 
 Each repository has runnable Python, Node.js and cURL examples for every main endpoint, plus real output samples.
 
+### Category hubs
+
+| Repository | What you get |
+|---|---|
+| [google-scraper-api](https://github.com/scrape-badger/google-scraper-api) | Every Google product we cover, with one example repo per product |
+| [ecommerce-scraper-api](https://github.com/scrape-badger/ecommerce-scraper-api) | Every marketplace we cover, with one example repo per marketplace |
+| [llm-scraper-api](https://github.com/scrape-badger/llm-scraper-api) | Answers and sources from every major AI assistant, one example repo each |
+
 ### Social media
 
 | Repository | What you get |
@@ -21,6 +29,10 @@ Each repository has runnable Python, Node.js and cURL examples for every main en
 | [reddit-scraper](https://github.com/scrape-badger/reddit-scraper) | Posts, comment threads, subreddits, users and search |
 | [instagram-scraper](https://github.com/scrape-badger/instagram-scraper) | Public profiles, posts, reels, comments, hashtags and search |
 | [youtube-scraper-api](https://github.com/scrape-badger/youtube-scraper-api) | Videos, Shorts, channels, comments, transcripts, search and trending |
+| [tiktok-scraper](https://github.com/scrape-badger/tiktok-scraper) | Profiles, videos, comments, hashtags, sounds, search and TikTok Shop |
+| [facebook-scraper](https://github.com/scrape-badger/facebook-scraper) | Marketplace listings, Pages, posts, comments, groups and the Ad Library |
+| [linkedin-scraper](https://github.com/scrape-badger/linkedin-scraper) | Jobs, companies, schools, public profiles and posts |
+| [twitter-streaming-api](https://github.com/scrape-badger/twitter-streaming-api) | New tweets from accounts and search queries in real time, by webhook or WebSocket |
 
 ### Google
 
@@ -29,6 +41,19 @@ Each repository has runnable Python, Node.js and cURL examples for every main en
 | [google-serp-api](https://github.com/scrape-badger/google-serp-api) | Organic results, ads, AI Overviews, People Also Ask and knowledge graph |
 | [google-maps-scraper](https://github.com/scrape-badger/google-maps-scraper) | Places, business details, reviews, photos and posts |
 | [google-ai-mode-scraper](https://github.com/scrape-badger/google-ai-mode-scraper) | Google AI Mode answers and AI Overviews with their cited sources |
+| [google-maps-reviews-scraper](https://github.com/scrape-badger/google-maps-reviews-scraper) | Every review of a place, sorted and paginated |
+| [google-news-scraper](https://github.com/scrape-badger/google-news-scraper) | News articles by keyword, topic feeds and top stories |
+| [google-trends-api](https://github.com/scrape-badger/google-trends-api) | Interest over time, by region, related queries and trending searches |
+| [google-jobs-scraper](https://github.com/scrape-badger/google-jobs-scraper) | Job listings with company, salary, description and apply links |
+| [google-shopping-scraper](https://github.com/scrape-badger/google-shopping-scraper) | Product search, prices, seller offers and product details |
+| [google-hotels-scraper](https://github.com/scrape-badger/google-hotels-scraper) | Hotel search with nightly prices, plus details and prices by booking site |
+| [google-flights-scraper](https://github.com/scrape-badger/google-flights-scraper) | Flight offers with prices and times, plus the cheapest fare per date |
+| [google-scholar-scraper](https://github.com/scrape-badger/google-scholar-scraper) | Papers, citation counts, author profiles and ready-made citations |
+| [google-images-scraper](https://github.com/scrape-badger/google-images-scraper) | Image results with source pages, thumbnails and original image URLs |
+| [google-patents-scraper](https://github.com/scrape-badger/google-patents-scraper) | Patent search and full patent records with claims and citations |
+| [google-finance-scraper](https://github.com/scrape-badger/google-finance-scraper) | Quotes for stocks, indexes, crypto and currencies |
+| [google-lens-api](https://github.com/scrape-badger/google-lens-api) | Reverse image search with visual matches, exact matches and product prices |
+| [google-autocomplete-api](https://github.com/scrape-badger/google-autocomplete-api) | Google search suggestions for any country and language |
 
 ### AI answer engines (LLMs)
 
@@ -37,6 +62,9 @@ Each repository has runnable Python, Node.js and cURL examples for every main en
 | [chatgpt-scraper](https://github.com/scrape-badger/chatgpt-scraper) | Answers and cited sources from chatgpt.com, plus brand-visibility scoring |
 | [perplexity-scraper](https://github.com/scrape-badger/perplexity-scraper) | Answers and cited sources from perplexity.ai, plus brand-visibility scoring |
 | [gemini-scraper](https://github.com/scrape-badger/gemini-scraper) | Answers and cited sources from gemini.google.com, plus brand-visibility scoring |
+| [copilot-scraper](https://github.com/scrape-badger/copilot-scraper) | Answers and cited sources from Copilot Search in Bing, plus brand-visibility scoring |
+| [grok-scraper](https://github.com/scrape-badger/grok-scraper) | Answers, web sources and X posts from Grok, plus brand-visibility scoring |
+| [meta-ai-scraper](https://github.com/scrape-badger/meta-ai-scraper) | Answers from the meta.ai assistant, with the links it cites |
 
 ### E-commerce
 
@@ -45,6 +73,60 @@ Each repository has runnable Python, Node.js and cURL examples for every main en
 | [amazon-scraper-api](https://github.com/scrape-badger/amazon-scraper-api) | Products, search, offers, reviews, bestsellers, deals and sellers on 20 marketplaces |
 | [ebay-scraper](https://github.com/scrape-badger/ebay-scraper) | Active and sold listings, item details, reviews and sellers on 18 marketplaces |
 | [walmart-scraper](https://github.com/scrape-badger/walmart-scraper) | Search, product pages, prices, reviews, sellers, deals and stores on walmart.com |
+| [vinted-scraper](https://github.com/scrape-badger/vinted-scraper) | Search by text or photo, items, sellers, brands and reference data on 27 markets |
+| [etsy-scraper](https://github.com/scrape-badger/etsy-scraper) | Search, listings, shops, reviews, categories and suggestions |
+| [aliexpress-scraper](https://github.com/scrape-badger/aliexpress-scraper) | Search, products, SKU prices, reviews, stores and categories |
+| [target-scraper](https://github.com/scrape-badger/target-scraper) | Search, products, prices, reviews, Q&A, store stock and stores on target.com |
+| [best-buy-scraper](https://github.com/scrape-badger/best-buy-scraper) | Search, products, specs, prices, reviews, Q&A, deals and pickup on bestbuy.com |
+| [asos-scraper](https://github.com/scrape-badger/asos-scraper) | Search, products, stock and prices per size, categories and filters on 11 storefronts |
+| [depop-scraper](https://github.com/scrape-badger/depop-scraper) | Second-hand fashion search, product details and seller shops in 10 markets |
+| [wallapop-scraper](https://github.com/scrape-badger/wallapop-scraper) | Second-hand listings, items, sellers and reviews in Spain, Italy and Portugal |
+| [leboncoin-scraper](https://github.com/scrape-badger/leboncoin-scraper) | French classified ads, ad details, similar ads and sellers, by region or city |
+| [gumtree-scraper](https://github.com/scrape-badger/gumtree-scraper) | Classifieds search, listings, vehicle specs and seller listings in the UK, Australia and South Africa |
+| [autoscout24-scraper](https://github.com/scrape-badger/autoscout24-scraper) | Car search, full vehicle specs, equipment and dealer details in 8 European markets |
+
+### Search engines
+
+| Repository | What you get |
+|---|---|
+| [bing-search-api](https://github.com/scrape-badger/bing-search-api) | Web results, ads, images, videos, news and autocomplete |
+| [yahoo-search-api](https://github.com/scrape-badger/yahoo-search-api) | Web results, ads, images, videos, news and autocomplete |
+| [duckduckgo-scraper](https://github.com/scrape-badger/duckduckgo-scraper) | Web results, images, news, videos, suggestions and Instant Answers |
+| [yandex-scraper](https://github.com/scrape-badger/yandex-scraper) | Web results, image search and reverse image search |
+| [baidu-scraper](https://github.com/scrape-badger/baidu-scraper) | Web results with real URLs, Baidu cards, news, images and autocomplete |
+| [naver-scraper](https://github.com/scrape-badger/naver-scraper) | Search, Naver Place details and reviews, and Shopping rankings |
+
+### Real estate
+
+| Repository | What you get |
+|---|---|
+| [zillow-scraper](https://github.com/scrape-badger/zillow-scraper) | Listings, property details, Zestimates, price history and apartment buildings |
+| [redfin-scraper](https://github.com/scrape-badger/redfin-scraper) | Homes for sale, Redfin Estimate, price and tax history, schools |
+| [realtor-scraper](https://github.com/scrape-badger/realtor-scraper) | For-sale, rental and sold listings, price and tax history, schools |
+| [apartments-scraper](https://github.com/scrape-badger/apartments-scraper) | US rentals, floor plans and unit-level rents |
+| [idealista-scraper](https://github.com/scrape-badger/idealista-scraper) | Listings, property details and agencies in Spain, Italy and Portugal |
+| [immobiliare-scraper](https://github.com/scrape-badger/immobiliare-scraper) | Italian listings, agencies and €/m² price history |
+
+### Travel and local
+
+| Repository | What you get |
+|---|---|
+| [booking-scraper](https://github.com/scrape-badger/booking-scraper) | Hotel search, property details, room rates and guest reviews |
+| [airbnb-scraper](https://github.com/scrape-badger/airbnb-scraper) | Stays search, listing details, calendars, reviews and Experiences |
+| [yelp-scraper](https://github.com/scrape-badger/yelp-scraper) | Ranked business search with ratings, categories, price and hours (US and Canada) |
+
+### App stores
+
+| Repository | What you get |
+|---|---|
+| [google-play-scraper](https://github.com/scrape-badger/google-play-scraper) | App details, reviews, permissions, similar apps and categories on 47 storefronts |
+| [app-store-scraper](https://github.com/scrape-badger/app-store-scraper) | App details, reviews, developer apps and top charts on 170 storefronts |
+
+### Developer data
+
+| Repository | What you get |
+|---|---|
+| [github-scraper](https://github.com/scrape-badger/github-scraper) | Public profiles, pinned repos, contributions, stars and repository details |
 
 ## SDKs and tools
 
