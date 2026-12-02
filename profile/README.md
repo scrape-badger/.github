@@ -50,6 +50,8 @@ Each repository has runnable Python, Node.js and cURL examples for every main en
 | [google-flights-scraper](https://github.com/scrape-badger/google-flights-scraper) | Flight offers with prices and times, plus the cheapest fare per date |
 | [google-scholar-scraper](https://github.com/scrape-badger/google-scholar-scraper) | Papers, citation counts, author profiles and ready-made citations |
 | [google-images-scraper](https://github.com/scrape-badger/google-images-scraper) | Image results with source pages, thumbnails and original image URLs |
+| [google-video-scraper](https://github.com/scrape-badger/google-video-scraper) | Results of Google's Videos tab for any query, country and language |
+| [google-shorts-scraper](https://github.com/scrape-badger/google-shorts-scraper) | Short videos from YouTube, TikTok, Instagram and Facebook for any search |
 | [google-patents-scraper](https://github.com/scrape-badger/google-patents-scraper) | Patent search and full patent records with claims and citations |
 | [google-finance-scraper](https://github.com/scrape-badger/google-finance-scraper) | Quotes for stocks, indexes, crypto and currencies |
 | [google-lens-api](https://github.com/scrape-badger/google-lens-api) | Reverse image search with visual matches, exact matches and product prices |
@@ -91,6 +93,7 @@ Each repository has runnable Python, Node.js and cURL examples for every main en
 |---|---|
 | [bing-search-api](https://github.com/scrape-badger/bing-search-api) | Web results, ads, images, videos, news and autocomplete |
 | [yahoo-search-api](https://github.com/scrape-badger/yahoo-search-api) | Web results, ads, images, videos, news and autocomplete |
+| [brave-search-api](https://github.com/scrape-badger/brave-search-api) | Web results, rich blocks, images, videos, news and autocomplete |
 | [duckduckgo-scraper](https://github.com/scrape-badger/duckduckgo-scraper) | Web results, images, news, videos, suggestions and Instant Answers |
 | [yandex-scraper](https://github.com/scrape-badger/yandex-scraper) | Web results, image search and reverse image search |
 | [baidu-scraper](https://github.com/scrape-badger/baidu-scraper) | Web results with real URLs, Baidu cards, news, images and autocomplete |
